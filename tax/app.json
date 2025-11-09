@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Tax Shield",
+    "slug": "tax-shield",
+    "scheme": "taxshield",
+    "plugins": ["expo-router"]
+  }
+}
+
+
